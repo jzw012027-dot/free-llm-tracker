@@ -1,8 +1,14 @@
 {
-  "updated_at": "2026-12-04T13:34:16Z",
+  "updated_at": "2026-12-05T10:50:29Z",
   "source": "https://openrouter.ai/api/v1/models",
-  "count": 15,
+  "count": 16,
   "models": [
+    {
+      "id": "stealth/tinsel-alpha",
+      "name": "Tinsel Alpha",
+      "context_length": 1048576,
+      "modality": "text+image+file+audio+video->text"
+    },
     {
       "id": "particle-ai/particle-1:free",
       "name": "Particle AI: Particle-1 (free)",
@@ -43,13 +49,13 @@
       "id": "nvidia/nemotron-3.5-lightning:free",
       "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
       "context_length": 1000000,
-      "modality": "text+image->text"
+      "modality": "text->text"
     },
     {
       "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
       "name": "NVIDIA: Nemotron 3 Ultra (free)",
       "context_length": 1000000,
-      "modality": "text+image->text"
+      "modality": "text->text"
     },
     {
       "id": "~recursive/flint-latest:free",

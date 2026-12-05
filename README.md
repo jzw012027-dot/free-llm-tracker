@@ -10,10 +10,11 @@ Free tiers change constantly: models get added, quotas shrink, "free" endpoints 
 
 <!-- FREE-MODELS-START -->
 
-_Last updated: 2026-12-04 13:34 UTC · 15 free models on OpenRouter_
+_Last updated: 2026-12-05 10:50 UTC · 16 free models on OpenRouter_
 
 | Model | Context | Modality |
 | --- | --- | --- |
+| [Tinsel Alpha](https://openrouter.ai/stealth/tinsel-alpha) | 1.05M | text+image+file+audio+video->text |
 | [Particle AI: Particle-1 (free)](https://openrouter.ai/particle-ai/particle-1:free) | 1.05M | text+image->text |
 | [Google: Lyria 3 Pro Preview](https://openrouter.ai/google/lyria-3-pro-preview) | 1.05M | text+image->text+audio |
 | [Google: Lyria 3 Clip Preview](https://openrouter.ai/google/lyria-3-clip-preview) | 1.05M | text+image->text+audio |
