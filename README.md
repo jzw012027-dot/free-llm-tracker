@@ -10,7 +10,7 @@ Free tiers change constantly: models get added, quotas shrink, "free" endpoints 
 
 <!-- FREE-MODELS-START -->
 
-_Last updated: 2026-12-06 10:30 UTC · 16 free models on OpenRouter_
+_Last updated: 2026-12-07 11:42 UTC · 15 free models on OpenRouter_
 
 | Model | Context | Modality |
 | --- | --- | --- |
@@ -18,7 +18,6 @@ _Last updated: 2026-12-06 10:30 UTC · 16 free models on OpenRouter_
 | [Particle AI: Particle-1 (free)](https://openrouter.ai/particle-ai/particle-1:free) | 1.05M | text+image->text |
 | [Google: Lyria 3 Pro Preview](https://openrouter.ai/google/lyria-3-pro-preview) | 1.05M | text+image->text+audio |
 | [Google: Lyria 3 Clip Preview](https://openrouter.ai/google/lyria-3-clip-preview) | 1.05M | text+image->text+audio |
-| [Baidu: ERNIE-5.5-Flash-Preview (free)](https://openrouter.ai/baidu/ernie-5.5-flash-preview:free) | 1.02M | text->text |
 | [ScaleDown: Toolcall (free)](https://openrouter.ai/scaledown/toolcall:free) | 1M | text->text |
 | [NVIDIA: Nemotron 3.5 Super VL (free)](https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free) | 1M | text+image+video->text |
 | [NVIDIA: Nemotron 3.5 Lightning (free)](https://openrouter.ai/nvidia/nemotron-3.5-lightning:free) | 1M | text->text |

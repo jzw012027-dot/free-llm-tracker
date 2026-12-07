@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-06T10:30:03Z",
+  "updated_at": "2026-12-07T11:42:11Z",
   "source": "https://openrouter.ai/api/v1/models",
-  "count": 16,
+  "count": 15,
   "models": [
     {
       "id": "stealth/tinsel-alpha",
@@ -26,12 +26,6 @@
       "name": "Google: Lyria 3 Clip Preview",
       "context_length": 1048576,
       "modality": "text+image->text+audio"
-    },
-    {
-      "id": "baidu/ernie-5.5-flash-preview:free",
-      "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
-      "context_length": 1024000,
-      "modality": "text->text"
     },
     {
       "id": "scaledown/toolcall:free",
