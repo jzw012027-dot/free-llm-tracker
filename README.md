@@ -10,7 +10,7 @@ Free tiers change constantly: models get added, quotas shrink, "free" endpoints 
 
 <!-- FREE-MODELS-START -->
 
-_Last updated: 2026-12-07 11:42 UTC · 15 free models on OpenRouter_
+_Last updated: 2026-12-08 13:22 UTC · 15 free models on OpenRouter_
 
 | Model | Context | Modality |
 | --- | --- | --- |
