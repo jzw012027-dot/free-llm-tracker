@@ -1,19 +1,13 @@
 {
-  "updated_at": "2026-12-09T14:58:52Z",
+  "updated_at": "2026-12-10T16:57:35Z",
   "source": "https://openrouter.ai/api/v1/models",
-  "count": 15,
+  "count": 14,
   "models": [
     {
       "id": "meta/muse-ember-1.1:free",
       "name": "Meta: Muse Ember 1.1 (free)",
       "context_length": 1048576,
       "modality": "text+image+file+audio+video->text"
-    },
-    {
-      "id": "particle-ai/particle-1:free",
-      "name": "Particle AI: Particle-1 (free)",
-      "context_length": 1048576,
-      "modality": "text+image->text"
     },
     {
       "id": "google/lyria-3-pro-preview",
