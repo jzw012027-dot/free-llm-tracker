@@ -1,13 +1,25 @@
 {
-  "updated_at": "2026-12-13T16:07:01Z",
+  "updated_at": "2026-12-14T17:35:03Z",
   "source": "https://openrouter.ai/api/v1/models",
-  "count": 14,
+  "count": 16,
   "models": [
     {
       "id": "meta/muse-ember-1.1:free",
       "name": "Meta: Muse Ember 1.1 (free)",
       "context_length": 1048576,
       "modality": "text+image+file+audio+video->text"
+    },
+    {
+      "id": "~z-ai/glm-latest:free",
+      "name": "Z.ai: GLM Latest (free)",
+      "context_length": 1048576,
+      "modality": "text->text"
+    },
+    {
+      "id": "z-ai/glm-5.3:free",
+      "name": "Z.ai: GLM 5.3 (free)",
+      "context_length": 1048576,
+      "modality": "text->text"
     },
     {
       "id": "google/lyria-3-pro-preview",
