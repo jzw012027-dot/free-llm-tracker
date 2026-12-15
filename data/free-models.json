@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-14T17:35:03Z",
+  "updated_at": "2026-12-15T21:47:05Z",
   "source": "https://openrouter.ai/api/v1/models",
-  "count": 16,
+  "count": 17,
   "models": [
     {
       "id": "meta/muse-ember-1.1:free",
@@ -98,6 +98,12 @@
       "name": "Free Models Router",
       "context_length": 200000,
       "modality": "text+image->text"
+    },
+    {
+      "id": "scaledown/toolcall-fast:free",
+      "name": "ScaleDown: Toolcall Fast (free)",
+      "context_length": 100000,
+      "modality": "text->text"
     }
   ]
 }

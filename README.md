@@ -10,7 +10,7 @@ Free tiers change constantly: models get added, quotas shrink, "free" endpoints 
 
 <!-- FREE-MODELS-START -->
 
-_Last updated: 2026-12-14 17:35 UTC · 16 free models on OpenRouter_
+_Last updated: 2026-12-15 21:47 UTC · 17 free models on OpenRouter_
 
 | Model | Context | Modality |
 | --- | --- | --- |
@@ -30,6 +30,7 @@ _Last updated: 2026-12-14 17:35 UTC · 16 free models on OpenRouter_
 | [Google: Gemma 4 31B (free)](https://openrouter.ai/google/gemma-4-31b-it:free) | 262K | text+image+video->text |
 | [NVIDIA: Nemotron 3 Nano Omni (free)](https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free) | 256K | text+image+audio+video->text |
 | [Free Models Router](https://openrouter.ai/openrouter/free) | 200K | text+image->text |
+| [ScaleDown: Toolcall Fast (free)](https://openrouter.ai/scaledown/toolcall-fast:free) | 100K | text->text |
 
 <!-- FREE-MODELS-END -->
 
