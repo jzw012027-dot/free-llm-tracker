@@ -10,11 +10,11 @@ Free tiers change constantly: models get added, quotas shrink, "free" endpoints 
 
 <!-- FREE-MODELS-START -->
 
-_Last updated: 2026-12-15 21:47 UTC · 17 free models on OpenRouter_
+_Last updated: 2026-12-16 13:32 UTC · 17 free models on OpenRouter_
 
 | Model | Context | Modality |
 | --- | --- | --- |
-| [Meta: Muse Ember 1.1 (free)](https://openrouter.ai/meta/muse-ember-1.1:free) | 1.05M | text+image+file+audio+video->text |
+| [Google: Lyria 4](https://openrouter.ai/google/lyria-4) | 1.05M | text+audio->text+audio |
 | [Z.ai: GLM Latest (free)](https://openrouter.ai/~z-ai/glm-latest:free) | 1.05M | text->text |
 | [Z.ai: GLM 5.3 (free)](https://openrouter.ai/z-ai/glm-5.3:free) | 1.05M | text->text |
 | [Google: Lyria 3 Pro Preview](https://openrouter.ai/google/lyria-3-pro-preview) | 1.05M | text+image->text+audio |

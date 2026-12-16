@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-15T21:47:05Z",
+  "updated_at": "2026-12-16T13:32:08Z",
   "source": "https://openrouter.ai/api/v1/models",
   "count": 17,
   "models": [
     {
-      "id": "meta/muse-ember-1.1:free",
-      "name": "Meta: Muse Ember 1.1 (free)",
+      "id": "google/lyria-4",
+      "name": "Google: Lyria 4",
       "context_length": 1048576,
-      "modality": "text+image+file+audio+video->text"
+      "modality": "text+audio->text+audio"
     },
     {
       "id": "~z-ai/glm-latest:free",
