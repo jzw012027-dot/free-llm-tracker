@@ -1,8 +1,14 @@
 {
-  "updated_at": "2026-12-18T08:24:22Z",
+  "updated_at": "2026-12-19T07:59:33Z",
   "source": "https://openrouter.ai/api/v1/models",
-  "count": 17,
+  "count": 18,
   "models": [
+    {
+      "id": "prime-intellect/intellect-4:free",
+      "name": "Prime Intellect: INTELLECT-4 (free)",
+      "context_length": 1048576,
+      "modality": "text->text"
+    },
     {
       "id": "google/lyria-4",
       "name": "Google: Lyria 4",
