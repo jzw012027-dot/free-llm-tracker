@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T09:02:58Z",
+  "updated_at": "2026-12-23T08:52:04Z",
   "source": "https://openrouter.ai/api/v1/models",
   "count": 18,
   "models": [
@@ -14,6 +14,12 @@
       "name": "Google: Lyria 4",
       "context_length": 1048576,
       "modality": "text+audio->text+audio"
+    },
+    {
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "context_length": 1048576,
+      "modality": "text+image->text"
     },
     {
       "id": "~z-ai/glm-latest:free",
@@ -104,12 +110,6 @@
       "name": "Free Models Router",
       "context_length": 200000,
       "modality": "text+image->text"
-    },
-    {
-      "id": "scaledown/toolcall-fast:free",
-      "name": "ScaleDown: Toolcall Fast (free)",
-      "context_length": 100000,
-      "modality": "text->text"
     }
   ]
 }
